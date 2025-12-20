@@ -64,9 +64,8 @@ The project has a modular file structure for sustainability and readability:
 <img src="images/index.png" width="300" alt="Home Page Preview">
 👤 Author & Contact
 Görkem Taha Çanakcı
-
+<br>
 <div align="left"> <a href="https://www.linkedin.com/in/g%C3%B6rkem-taha-%C3%A7-31521028a/" target="_blank"> 
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"> 
 </a> <a href="mailto:gorkemtaha1000@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> </a> 
-  <a href="https://github.com/Gorkem-Taha" target="_blank"> <img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-100000%3Fstyle%3Dfor-the-badge%26logo%3Dgithub%26logoColor%3Dwhite" alt="GitHub"> </a> 
 </div>
