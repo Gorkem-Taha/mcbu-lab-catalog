@@ -66,7 +66,7 @@ The project has a modular file structure for sustainability and readability:
 Görkem Taha Çanakcı
 
 <div align="left"> <a href="https://www.linkedin.com/in/g%C3%B6rkem-taha-%C3%A7-31521028a/" target="_blank"> 
-  <img src="https://www.google.com/search?q=https://img.shields.io/badge/LinkedIn-0077B5%3Fstyle%3Dfor-the-badge%26logo%3Dlinkedin%26logoColor%3Dwhite" alt="LinkedIn"> 
+  <img src="https://imgs.search.brave.com/XATwlzvAygQOLcfSoq_DYROZoWQ9EqKT78TuJNdqAvY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjMv/OTg2LzU2OC9zbWFs/bC9saW5rZWRpbi1s/b2dvLWxpbmtlZGlu/LWxvZ28tdHJhbnNw/YXJlbnQtbGlua2Vk/aW4taWNvbi10cmFu/c3BhcmVudC1mcmVl/LWZyZWUtcG5nLnBu/Zw" alt="LinkedIn"> 
 </a> <a href="mailto:gorkemtaha1000@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> </a> 
   <a href="https://github.com/Gorkem-Taha" target="_blank"> <img src="https://www.google.com/search?q=https://img.shields.io/badge/GitHub-100000%3Fstyle%3Dfor-the-badge%26logo%3Dgithub%26logoColor%3Dwhite" alt="GitHub"> </a> 
 </div>
