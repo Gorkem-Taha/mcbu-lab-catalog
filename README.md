@@ -1,7 +1,7 @@
 # 🎓 MCBU Technical Sciences Vocational School - Digital Laboratory Catalog
 
 ![Project Banner](https://img.shields.io/badge/MCBU-Technical%20Sciences%20Vocational%20School-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Live-success?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-1.0.0-orange?style=for-the-badge)
 
 > A comprehensive web project presenting all laboratories, technical equipment, and course contents within **Manisa Celal Bayar University Technical Sciences Vocational School** in a digital environment.
