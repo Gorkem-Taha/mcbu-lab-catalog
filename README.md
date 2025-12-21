@@ -64,6 +64,6 @@ The project has a modular file structure for sustainability and readability:
 ```
 ## 📜 License
 
-This project's source code is licensed under the **MIT License**. You are free to use, modify, and distribute the code as long as proper credit is given. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the [MIT License](LICENSE).  
 <br>
 Developed by **[Görkem Taha Çanakcı](https://github.com/Gorkem-Taha)**
