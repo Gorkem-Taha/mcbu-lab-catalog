@@ -36,6 +36,7 @@ The following technologies and methods were used in the development of the proje
 | ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) | Development environment. |
 
 ---
+![MainPage](images/index.png)
 
 ## 📂 File Architecture
 
@@ -61,7 +62,6 @@ The project has a modular file structure for sustainability and readability:
  ┃ ┗ 📜 variables.css          # Color and font variables
  ┗ 📜 index.html               # Main Landing Page
 ```
-<img src="images/index.png" width="300" alt="Home Page Preview">
 👤 Author & Contact
 Görkem Taha Çanakcı
 <br>
