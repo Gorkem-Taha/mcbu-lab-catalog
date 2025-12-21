@@ -61,8 +61,9 @@ The project has a modular file structure for sustainability and readability:
  ┃ ┗ 📜 variables.css          # Color and font variables
  ┗ 📜 index.html               # Main Landing Page
 ```
-📝 License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+## 📜 License
+
+This project's source code is licensed under the **MIT License**. You are free to use, modify, and distribute the code as long as proper credit is given. See the [LICENSE](LICENSE) file for details.
 <br>
 <img src="images/index.png" width="300" alt="Home Page Preview">
 👤 Author & Contact
