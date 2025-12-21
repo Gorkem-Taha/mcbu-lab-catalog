@@ -64,6 +64,8 @@ The project has a modular file structure for sustainability and readability:
 <img src="images/index.png" width="300" alt="Home Page Preview">
 👤 Author & Contact
 Görkem Taha Çanakcı
+📝 License
+This project is licensed under the MIT License. See the **LICENSE** file for details.
 <br>
 <div align="left"> <a href="https://www.linkedin.com/in/g%C3%B6rkem-taha-%C3%A7-31521028a/" target="_blank"> 
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"> 
