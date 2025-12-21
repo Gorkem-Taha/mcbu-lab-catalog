@@ -62,14 +62,6 @@ The project has a modular file structure for sustainability and readability:
  ┃ ┗ 📜 variables.css          # Color and font variables
  ┗ 📜 index.html               # Main Landing Page
 ```
-👤 Author & Contact
-Görkem Taha Çanakcı
-<br>
-<div align="left"> <a href="https://www.linkedin.com/in/g%C3%B6rkem-taha-%C3%A7-31521028a/" target="_blank"> 
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"> 
-</a> <a href="mailto:gorkemtaha1000@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"> </a> 
-</div>
-
 ## 📜 License
 
 This project's source code is licensed under the **MIT License**. You are free to use, modify, and distribute the code as long as proper credit is given. See the [LICENSE](LICENSE) file for details.
